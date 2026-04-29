@@ -1,3 +1,4 @@
 # happy
-This is my first it reposiory
+This is My First Git Reposiory
+<br>
 Author - Happy
