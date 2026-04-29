@@ -1,2 +1,3 @@
 # happy
-this is my first it reposiory
+This is my first it reposiory
+Author - Happy
